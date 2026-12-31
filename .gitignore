@@ -23,3 +23,13 @@ __pycache__/
 Thumbs.db
 .idea/
 .vscode/
+
+# Restored by tools/prepare.py
+/game/valley/pass.bin
+/game/materials/Swiss.ctex
+/android/runtime-1.34.zip
+
+# Editor-created sidecars (preprocessed textures have tracked imports)
+/game/**/*.uid
+/game/icon.png.import
+/game/splash.png.import

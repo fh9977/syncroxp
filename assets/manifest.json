@@ -1,0 +1,21 @@
+{
+  "game/valley/pass.bin": {
+    "sha256": "3c9914b66e6b4dc5a0a3e945de1e75499f608dcfd7bb506853b3593f42153b23",
+    "bytes": 87849264,
+    "codec": "deflate",
+    "parts": [
+      "pass.01",
+      "pass.02",
+      "pass.03",
+      "pass.04"
+    ]
+  },
+  "game/materials/Swiss.ctex": {
+    "sha256": "4b1377e672bd92c52671ee9bf38c2bd0ddfc4ab0aca03de31ed566613b955ce5",
+    "bytes": 12582996,
+    "codec": "deflate",
+    "parts": [
+      "swiss.01"
+    ]
+  }
+}

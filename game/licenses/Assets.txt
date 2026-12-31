@@ -1,0 +1,17 @@
+SYNCRO SIM 1.5  ·  Alpine Race
+Van and distant plant cutouts from the owner's earlier Syncro Proving Ground project.
+The following Poly Haven assets are CC0. See https://polyhaven.com/license
+lago_disola, rock_moss_set_01, rock_moss_set_02, rock_07, namaqualand_stones_01,
+forest_ground_04, brown_mud_rocks_01, gray_rocks, gravel_ground_01, asphalt_02,
+fir_tree_01, fern_02, grass_medium_01, flower_empodium.
+The Godot licence and third-party notices are included in this folder.
+Title artwork and launcher icon use the owner-supplied image.
+Barlow Condensed is distributed under the SIL Open Font License. See BarlowCondensed.txt.
+The slickrock outcrops, terrain relief, and water basins are procedural.
+The new route signs, map, detours, mudslide and crossings use procedural geometry and existing textures.
+
+Swiss road pictograms and numeral outlines adapted from the Federal Roads Office
+(OFROU / ASTRA) "Signaux", 1 July 2026, https://www.astra.admin.ch/fr/signaux
+Signs 1.01–1.02, 1.05–1.06, 1.08–1.09, 1.11–1.13, 1.30, 2.30, 4.17 and 7.07.
+Local numerals use the outlines in these plates and 2.17, 2.18, 2.30.1, 2.31,
+5.10, 5.15 and 5.17. Distances and grades apply only to this fictional race.

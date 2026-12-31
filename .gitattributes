@@ -1,0 +1,17 @@
+* -text
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.gdshaderinc text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.import text eol=lf
+*.glb binary
+*.bin binary
+*.ctex binary
+*.scn binary
+*.sample binary
+*.res binary
+assets/* binary
+assets/manifest.json text eol=lf diff

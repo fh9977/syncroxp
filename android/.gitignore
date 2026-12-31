@@ -1,0 +1,8 @@
+.local-signing/
+__pycache__/
+*.apk
+*.idsig
+*.keystore
+*.p12
+*.pass
+*.jks
