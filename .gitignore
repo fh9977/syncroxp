@@ -1,0 +1,25 @@
+# Local build outputs and export credentials
+/build/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+.local-signing/
+export_credentials.cfg
+local.properties
+
+# Editor, user and test state
+.godot/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
